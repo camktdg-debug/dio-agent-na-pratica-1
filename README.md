@@ -78,20 +78,20 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="977" height="465" alt="image" src="https://github.com/user-attachments/assets/5fd3981a-62e7-4daa-9b8b-7d341b7d5b1f" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="986" height="485" alt="image" src="https://github.com/user-attachments/assets/e5724895-a0f8-46b0-9ad8-fd587d645dda" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1012" height="436" alt="image" src="https://github.com/user-attachments/assets/23c0c81f-f957-4926-8c4e-4bc079c5f623" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1002" height="456" alt="image" src="https://github.com/user-attachments/assets/3e91908f-3ff8-4df1-a9a5-a7db15eefee3" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi uma experiencia ótima, pois foi possivel utilizar o Antigravity
